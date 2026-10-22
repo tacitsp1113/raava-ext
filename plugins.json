@@ -1,0 +1,256 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/AresHDProvider.cs3?v=1&h=2886b65c",
+    "status": 1,
+    "version": 1,
+    "name": "AresHDProvider",
+    "internalName": "AresHDProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas y series en Latino desde AresHD (Vidara, VidHide, Vimeos, VOE).",
+    "fileSize": 46584,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=areshd.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-dd2e459ad403fc4da99e90ff6d8d43527ceb61943d17f13f38e0b0012886b65c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/CinecalidadProvider.cs3?v=2&h=1f212ed2",
+    "status": 1,
+    "version": 2,
+    "name": "CinecalidadProvider",
+    "internalName": "CinecalidadProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas y series en alta calidad.",
+    "fileSize": 49691,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cinecalidad.am&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-69c81c1e5e4b629d4ad44cf476bd9b688cab0c242bab45f377bbabdb1f212ed2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/CuevanaProvider.cs3?v=16&h=71af270b",
+    "status": 1,
+    "version": 16,
+    "name": "CuevanaProvider",
+    "internalName": "CuevanaProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "La clasica pagina de peliculas y series.",
+    "fileSize": 60875,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cuevana3.sc&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6735e6982e54543c63c48e6192df010af9c57d7e74b6fb948a9149d671af270b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/EntrepeliculasyseriesProvider.cs3?v=12&h=b316083e",
+    "status": 1,
+    "version": 12,
+    "name": "EntrepeliculasyseriesProvider",
+    "internalName": "EntrepeliculasyseriesProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "fileSize": 78169,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=entrepeliculasyseries.nz&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-ea90723464eda742a724df39d5120e9a4669d3f453b81b2969c129bab316083e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/FuegoCineProvider.cs3?v=1&h=63afbd04",
+    "status": 1,
+    "version": 1,
+    "name": "FuegoCineProvider",
+    "internalName": "FuegoCineProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas y series en Latino desde FuegoCine.",
+    "fileSize": 51188,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fuegocine.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-33681017bc4343aa994c04e16ab2ad79a16e7f931628dcadfbd4744f63afbd04"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/HackstoreProvider.cs3?v=7&h=1cdad25d",
+    "status": 1,
+    "version": 7,
+    "name": "HackstoreProvider",
+    "internalName": "HackstoreProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Películas, Series y Animes en excelente calidad HD y 4K.",
+    "fileSize": 72803,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hackstore2.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6939895e97a0413583293d660ff1d98af1426a5c3bc8ec865bac3e5d1cdad25d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/LaMovieProvider.cs3?v=2&h=96af50e0",
+    "status": 1,
+    "version": 2,
+    "name": "LaMovieProvider",
+    "internalName": "LaMovieProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "fileSize": 59593,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-32x32.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b8e940b97dbd159dd8c435f2fe805c23b43b1fb321c20f8788e92ad196af50e0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/PelisPlusProvider.cs3?v=1&h=e7643955",
+    "status": 1,
+    "version": 1,
+    "name": "PelisPlusProvider",
+    "internalName": "PelisPlusProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Películas y Series en Español Latino y Subtitulado HD.",
+    "fileSize": 53524,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=pelisplushd.bz&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-aeb62884dcf3a0573a70a951bb1f2aecf8dc59f8ab63f4eda075a903e7643955"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/PoseidonHDProvider.cs3?v=1&h=a4d5ea76",
+    "status": 1,
+    "version": 1,
+    "name": "PoseidonHDProvider",
+    "internalName": "PoseidonHDProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas y series en Latino y Subtitulado desde PoseidonHD.",
+    "fileSize": 49090,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=poseidonhd2.co&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-36f826764a222d7573eb73977fa690dec5c4661e5ba9a55b546bdb94a4d5ea76"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/SeriesKaoProvider.cs3?v=1&h=d019e2c6",
+    "status": 1,
+    "version": 1,
+    "name": "SeriesKaoProvider",
+    "internalName": "SeriesKaoProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas, series y anime en Latino y Subtitulado desde SeriesKao.",
+    "fileSize": 54863,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=serieskao.top&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-400ac1f67712564c3fd12f76698984bfe51da8833472dab3a1221a46d019e2c6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/SoloLatinoProvider.cs3?v=22&h=c3dc03a1",
+    "status": 1,
+    "version": 22,
+    "name": "SoloLatinoProvider",
+    "internalName": "SoloLatinoProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Peliculas, series, animes y cartoons en Español y Español Latio",
+    "fileSize": 104754,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://sololatino.net/wp-content/uploads/2020/10/cropped-logo-final-192x192.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8e41ffd249e31bc34d1736d84613b45b10e1a431bda3c3cc46c66349c3dc03a1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/builds/TacitLiveProvider.cs3?v=6&h=8f2bafd5",
+    "status": 1,
+    "version": 6,
+    "name": "TacitLiveProvider",
+    "internalName": "TacitLiveProvider",
+    "authors": [
+      "TACIT"
+    ],
+    "description": "Deportes y Television en Vivo 24/7 (ESPN, Fox Sports, TUDN, Star+, Azteca 7).",
+    "fileSize": 54338,
+    "repositoryUrl": "https://github.com/tacitsp1113/raava-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/tacitsp1113/raava-ext/main/assets/tacitlive.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-b7ee3bd180621c3faed1fa72bd7ad78ecec865c34d308f5a6179219c8f2bafd5"
+  }
+]
